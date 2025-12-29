@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619941363656",
+    "project_id": "vinabank",
+    "storage_bucket": "vinabank.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619941363656:android:759898bb76b43bc9424afd",
+        "android_client_info": {
+          "package_name": "com.kiennguyen.vinabank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI4V2eQV9oiQgRN6VC1pIMKwEYXGelERM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

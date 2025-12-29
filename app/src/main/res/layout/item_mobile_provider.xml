@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutProviderContainer"
+    android:layout_width="110dp"
+    android:layout_height="80dp"
+    android:layout_margin="6dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="8dp"
+    android:background="@drawable/bg_topup_item_premium"
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:id="@+id/ivProviderLogo"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@drawable/ic_bank_logo"
+        app:tint="#183469" />
+
+    <TextView
+        android:id="@+id/tvProviderName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Viettel"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#334155"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>
+

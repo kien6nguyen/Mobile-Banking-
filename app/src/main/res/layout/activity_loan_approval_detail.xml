@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:text="Chi tiết Hồ sơ vay"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Customer Info Section -->
+        <TextView android:text="Thông tin khách hàng" android:textStyle="bold" android:layout_marginBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvCustomerName" android:text="Tên: Loading..." android:layout_marginBottom="4dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvCustomerScore" android:text="Điểm tín dụng: Check later" android:layout_marginBottom="16dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <!-- Loan Info Section -->
+        <TextView android:text="Thông tin khoản vay" android:textStyle="bold" android:layout_marginBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        
+        <LinearLayout android:orientation="horizontal" android:layout_marginBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="Số tiền vay:" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/tvLoanAmount" android:textStyle="bold" android:text="..." android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="horizontal" android:layout_marginBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="Thu nhập:" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/tvIncome" android:textStyle="bold" android:text="..." android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="horizontal" android:layout_marginBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="Kỳ hạn:" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/tvTerm" android:textStyle="bold" android:text="..." android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        
+        <TextView android:text="Mục đích vay:" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvPurpose" android:text="..." android:background="#F5F5F5" android:padding="8dp" android:layout_marginBottom="24dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <!-- Actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            
+            <Button
+                android:id="@+id/btnReject"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Từ chối"
+                android:backgroundTint="#D32F2F"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnApprove"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Duyệt hồ sơ"
+                android:backgroundTint="#4CAF50"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

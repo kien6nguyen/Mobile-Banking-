@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    
+    <item
+        android:id="@+id/nav_accounts"
+        android:icon="@drawable/ic_account"
+        android:title="Tài khoản" />
+    
+    <item
+        android:id="@+id/nav_transfer"
+        android:icon="@drawable/ic_transfer"
+        android:title="Chuyển tiền" />
+
+    <item
+        android:id="@+id/nav_placeholder"
+        android:icon="@android:color/transparent"
+        android:title=""
+        android:enabled="false" />
+    
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@drawable/ic_transfer"
+        android:title="Lịch sử" />
+    
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_profile"
+        android:title="Cá nhân" />
+</menu>

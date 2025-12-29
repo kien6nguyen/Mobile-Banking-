@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Location Permissions -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    
+    <!-- Camera Permission for eKYC -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    
+    <!-- Biometric Permission -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+    
+    <!-- Camera Feature -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+
+    <application
+        android:name=".VinaBankApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.VinaBank"
+        tools:targetApi="31">
+
+        <!-- Login Activity là Activity chính -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Customer Main Activity -->
+        <activity
+            android:name=".activities.CustomerMainActivity"
+            android:exported="false" />
+
+        <!-- Transfer Activity -->
+        <activity
+            android:name=".activities.TransferActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+            
+        <!-- My Accounts Activity -->
+        <activity
+            android:name=".activities.MyAccountsActivity"
+            android:exported="false" />
+
+        <activity android:name=".activities.SavingsActivity" android:exported="false"/>
+        <activity
+            android:name=".activities.OpenSavingsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name=".activities.LoanRegistrationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <!-- OTP Verification Activity -->
+        <activity
+            android:name=".activities.OTPVerificationActivity"
+            android:exported="false" />
+
+        <!-- Bank Officer Activity -->
+        <activity
+            android:name=".activities.BankOfficerActivity"
+            android:exported="false" />
+
+        <!-- Face Verification Activity -->
+        <activity
+            android:name=".activities.FaceVerificationActivity"
+            android:exported="false" />
+
+        <!-- eKYC Activity -->
+        <activity
+            android:name=".activities.EKycActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.RegistrationSummaryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Account Details Activity -->
+        <activity
+            android:name=".activities.AccountDetailsActivity"
+            android:exported="false" />
+
+        <!-- Utilities Activity -->
+        <activity
+            android:name=".activities.UtilitiesActivity"
+            android:exported="false" />
+
+        <!-- Bill Payment Activity -->
+        <activity
+            android:name=".activities.BillPaymentActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Mobile Top Up Activity -->
+        <activity
+            android:name=".activities.MobileTopUpActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Branch Locator Activity -->
+        <activity
+            android:name=".activities.BranchLocatorActivity"
+            android:exported="false" />
+
+        <!-- Transaction History Activity -->
+        <activity
+            android:name=".activities.TransactionHistoryActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Deposit Withdraw Activity -->
+        <activity
+            android:name=".activities.PaymentWebViewActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.VinaBank.NoActionBar" />
+
+        <activity
+            android:name=".activities.DepositWithdrawActivity"
+            android:exported="false" />
+
+        <!-- Payment Activity -->
+        <activity
+            android:name=".activities.PaymentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.TransactionSuccessActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Create Customer Account Activity -->
+        <activity
+            android:name=".activities.CreateCustomerAccountActivity"
+            android:exported="false" />
+
+        <!-- Booking Activity -->
+        <activity
+            android:name=".activities.BookingActivity"
+            android:exported="false" />
+
+        <!-- Ecommerce Payment Activity -->
+        <activity
+            android:name=".activities.EcommercePaymentActivity"
+            android:exported="false" />
+
+        <!-- Navigation Activity -->
+        <activity
+            android:name=".activities.NavigationActivity"
+            android:exported="false" />
+
+        <!-- Profile Activity -->
+        <activity
+            android:name=".activities.ProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Settings Activity -->
+        <activity
+            android:name=".activities.SettingsActivity"
+            android:exported="false" />
+
+        <!-- Notifications Activity -->
+        <activity
+            android:name=".activities.NotificationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.NotificationDetailActivity"
+            android:exported="false" />
+
+        <!-- Manage Rates Activity -->
+        <activity
+            android:name=".activities.ManageRatesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.LoanDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.SavingsDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.LoanApprovalListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.LoanApprovalDetailActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".activities.CashDepositActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.GenerateQRActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.PortraitCaptureActivity"
+            android:screenOrientation="portrait"
+            android:stateNotNeeded="true"
+            android:windowSoftInputMode="stateAlwaysHidden"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.DeviceVerificationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <activity
+            android:name=".activities.PinSetupActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".activities.PinVerificationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".activities.UserDetailsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".activities.ManageCustomersActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".activities.ForceChangePasswordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${googleMapsApiKey}" />
+
+        <!-- reCAPTCHA Site Key -->
+        <meta-data
+            android:name="com.google.android.recaptcha.site_key"
+            android:value="${recaptchaSiteKey}" />
+
+        <activity
+            android:name=".activities.LoanScheduleActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".activities.BankRatesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+    </application>
+
+</manifest>

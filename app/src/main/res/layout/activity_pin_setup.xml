@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <!-- Header -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_back"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:tint="#1A237E"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Cài đặt mã PIN"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E" />
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tvInstruction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thiết lập mã PIN 6 số để xác nhận giao dịch"
+        android:textSize="16sp"
+        android:textColor="#757575"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <!-- PIN Input Dots -->
+    <LinearLayout
+        android:id="@+id/layoutPinDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginBottom="60dp">
+
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@drawable/bg_pin_dot_off" android:layout_margin="8dp" />
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@drawable/bg_pin_dot_off" android:layout_margin="8dp" />
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@drawable/bg_pin_dot_off" android:layout_margin="8dp" />
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@drawable/bg_pin_dot_off" android:layout_margin="8dp" />
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@drawable/bg_pin_dot_off" android:layout_margin="8dp" />
+        <View android:layout_width="16dp" android:layout_height="16dp" android:background="@drawable/bg_pin_dot_off" android:layout_margin="8dp" />
+
+    </LinearLayout>
+
+    <!-- Number Pad -->
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:layout_gravity="center"
+        android:alignmentMode="alignMargins"
+        android:columnOrderPreserved="false"
+        android:useDefaultMargins="true">
+
+        <Button style="@style/PinPadButton" android:text="1" />
+        <Button style="@style/PinPadButton" android:text="2" />
+        <Button style="@style/PinPadButton" android:text="3" />
+        <Button style="@style/PinPadButton" android:text="4" />
+        <Button style="@style/PinPadButton" android:text="5" />
+        <Button style="@style/PinPadButton" android:text="6" />
+        <Button style="@style/PinPadButton" android:text="7" />
+        <Button style="@style/PinPadButton" android:text="8" />
+        <Button style="@style/PinPadButton" android:text="9" />
+        <View android:layout_width="72dp" android:layout_height="72dp" />
+        <Button style="@style/PinPadButton" android:text="0" />
+        <ImageButton style="@style/PinPadImageButton" android:src="@drawable/ic_back" />
+
+    </GridLayout>
+
+</LinearLayout>

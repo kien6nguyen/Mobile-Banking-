@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_profile">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <RelativeLayout
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="20dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageButton
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="#FFFFFF"
+                android:clickable="false"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="Đăng ký Vay vốn"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF" />
+
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Support Message -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Hãy điền các thông tin để chúng tôi có thể hỗ trợ bạn tốt nhất."
+                    android:textSize="13sp"
+                    android:textColor="#E2E8F0"
+                    android:layout_marginBottom="24dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginEnd="24dp"
+                    android:gravity="center"
+                    android:alpha="0.8"/>
+
+                <!-- Content Card -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:cardCornerRadius="30dp"
+                    android:layout_marginBottom="-30dp"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="24dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="THÔNG TIN KHOẢN VAY"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#64748B"
+                            android:layout_marginBottom="16dp"
+                            android:letterSpacing="0.05" />
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="4dp"
+                            android:hint="Số tiền cần vay"
+                            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                            app:boxStrokeColor="#183469"
+                            app:hintTextColor="#183469"
+                            app:prefixText="VNĐ "
+                            app:prefixTextColor="#183469">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etLoanAmount"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="number"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:textColor="#183469" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <TextView
+                            android:id="@+id/tvAmountWords"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="20dp"
+                            android:textSize="13sp"
+                            android:textColor="#64748B"
+                            android:fontStyle="italic" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="HÌNH THỨC TRẢ NỢ"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#64748B"
+                            android:layout_marginBottom="12dp"
+                            android:letterSpacing="0.05" />
+
+                        <RadioGroup
+                            android:id="@+id/rgRepaymentMethod"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="12dp">
+                            <RadioButton android:id="@+id/rbMonthly" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:text="Dư nợ giảm dần" android:button="@null" android:background="@drawable/selector_term_button" android:textColor="@color/selector_term_text" android:gravity="center" android:layout_marginEnd="6dp" android:checked="true"/>
+                            <RadioButton android:id="@+id/rbOneTime" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:text="Trả cuối kỳ" android:button="@null" android:background="@drawable/selector_term_button" android:textColor="@color/selector_term_text" android:gravity="center" android:layout_marginStart="6dp"/>
+                        </RadioGroup>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* Phí tất toán trước hạn: 2% trên dư nợ còn lại"
+                            android:textSize="12sp"
+                            android:textColor="#EF4444"
+                            android:layout_marginBottom="24dp"
+                            android:textStyle="italic"
+                            android:alpha="0.8"/>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:hint="Thời hạn vay"
+                            app:boxStrokeColor="#183469"
+                            app:hintTextColor="#183469">
+                            <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                                android:id="@+id/spinnerTerm"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="none"
+                                android:textSize="16sp"
+                                android:textColor="#1E293B"
+                                android:popupBackground="@drawable/bg_dropdown_popup"
+                                android:dropDownVerticalOffset="4dp"/>
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="24dp"
+                            android:hint="Thu nhập hàng tháng"
+                            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                            app:boxStrokeColor="#183469"
+                            app:hintTextColor="#183469"
+                            app:prefixText="VNĐ "
+                            app:prefixTextColor="#183469">
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etIncome"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="number"
+                                android:textSize="16sp"
+                                android:textColor="#1E293B" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <!-- Preview Panels -->
+                        <LinearLayout
+                            android:id="@+id/cardMonthlyPayment"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:background="@drawable/bg_utility_item_ripple"
+                            android:padding="16dp"
+                            android:layout_marginBottom="24dp"
+                            android:visibility="visible">
+                            
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="CHI TIẾT TRẢ NỢ TẠM TÍNH"
+                                android:textSize="11sp"
+                                android:textStyle="bold"
+                                android:textColor="#183469"
+                                android:letterSpacing="0.05"
+                                android:layout_marginBottom="12dp"/>
+
+                            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="1">
+                                <TableRow android:layout_marginBottom="8dp">
+                                    <TextView android:text="Lãi suất áp dụng" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvAppliedRateMonthly" android:text="12.0%/năm" android:gravity="end" android:textStyle="bold" android:textColor="#183469"/>
+                                </TableRow>
+                                <TableRow android:layout_marginBottom="8dp">
+                                    <TextView android:text="Tiền gốc kỳ đầu" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvPrincipalMonthly" android:text="0 VND" android:gravity="end" android:textStyle="bold" android:textColor="#1E293B"/>
+                                </TableRow>
+                                <TableRow android:layout_marginBottom="8dp">
+                                    <TextView android:text="Tiền lãi kỳ đầu" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvInterestMonthly" android:text="0 VND" android:gravity="end" android:textStyle="bold" android:textColor="#1E293B"/>
+                                </TableRow>
+                                <TableRow android:layout_marginBottom="12dp">
+                                    <TextView android:text="Ngày trả nợ kỳ đầu" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvFirstDueDate" android:text="N/A" android:gravity="end" android:textStyle="bold" android:textColor="#1E293B"/>
+                                </TableRow>
+                                <View android:layout_height="1dp" android:background="#E2E8F0" android:layout_marginBottom="12dp"/>
+                                <TableRow>
+                                    <TextView android:text="Gốc và lãi kỳ đầu" android:textColor="#1E293B" android:textStyle="bold" android:textSize="14sp"/>
+                                    <TextView android:id="@+id/tvTotalMonthly" android:text="0 VND" android:gravity="end" android:textStyle="bold" android:textColor="#EF4444" android:textSize="16sp"/>
+                                </TableRow>
+                            </TableLayout>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnViewSchedule"
+                                style="@style/Widget.Material3.Button.TextButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Xem lịch trả nợ chi tiết"
+                                android:textSize="13sp"
+                                android:layout_gravity="center_horizontal"
+                                app:icon="@drawable/ic_calendar"
+                                android:textColor="#183469"
+                                app:iconTint="#183469"
+                                android:layout_marginTop="8dp"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/cardOneTimePayment"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:background="@drawable/bg_utility_item_ripple"
+                            android:padding="16dp"
+                            android:layout_marginBottom="24dp"
+                            android:visibility="gone">
+                            
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="CHI TIẾT TRẢ CUỐI KỲ"
+                                android:textSize="11sp"
+                                android:textStyle="bold"
+                                android:textColor="#183469"
+                                android:layout_marginBottom="12dp"/>
+
+                            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="1">
+                                <TableRow android:layout_marginBottom="8dp">
+                                    <TextView android:text="Lãi suất áp dụng" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvAppliedRateOneTime" android:text="12.0%/năm" android:gravity="end" android:textStyle="bold" android:textColor="#183469"/>
+                                </TableRow>
+                                <TableRow android:layout_marginBottom="8dp">
+                                    <TextView android:text="Tổng tiền gốc" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvTotalPrincipalOneTime" android:text="0 VND" android:gravity="end" android:textStyle="bold" android:textColor="#1E293B"/>
+                                </TableRow>
+                                <TableRow android:layout_marginBottom="8dp">
+                                    <TextView android:text="Tổng tiền lãi" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvTotalInterestOneTime" android:text="0 VND" android:gravity="end" android:textStyle="bold" android:textColor="#1E293B"/>
+                                </TableRow>
+                                <TableRow android:layout_marginBottom="8dp">
+                                    <TextView android:text="Thời hạn vay" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvTermDisplayOneTime" android:text="..." android:gravity="end" android:textStyle="bold" android:textColor="#1E293B"/>
+                                </TableRow>
+                                <TableRow android:layout_marginBottom="12dp">
+                                    <TextView android:text="Ngày đáo hạn" android:textColor="#64748B" android:textSize="13sp"/>
+                                    <TextView android:id="@+id/tvMaturityDate" android:text="N/A" android:gravity="end" android:textStyle="bold" android:textColor="#1E293B"/>
+                                </TableRow>
+                                <View android:layout_height="1dp" android:background="#E2E8F0" android:layout_marginBottom="12dp"/>
+                                <TableRow>
+                                    <TextView android:text="Tổng thanh toán" android:textColor="#1E293B" android:textStyle="bold" android:textSize="14sp"/>
+                                    <TextView android:id="@+id/tvGrandTotalOneTime" android:text="0 VND" android:gravity="end" android:textStyle="bold" android:textColor="#EF4444" android:textSize="16sp"/>
+                                </TableRow>
+                            </TableLayout>
+                        </LinearLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="Mục đích vay &amp; Ghi chú"
+                            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                            android:layout_marginBottom="32dp"
+                            app:boxStrokeColor="#183469"
+                            app:hintTextColor="#183469">
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etPurpose"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="textMultiLine"
+                                android:minLines="3"
+                                android:textSize="15sp"
+                                android:textColor="#1E293B" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSubmit"
+                            android:layout_width="match_parent"
+                            android:layout_height="60dp"
+                            android:text="NỘP HỒ SƠ VAY"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            app:cornerRadius="16dp"
+                            android:backgroundTint="#183469"
+                            app:elevation="4dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Bằng việc nộp hồ sơ, bạn đồng ý với các điều khoản vay vốn của VinaBank."
+                            android:textSize="11sp"
+                            android:textColor="#94A3B8"
+                            android:gravity="center"
+                            android:layout_marginTop="16dp"
+                            android:paddingBottom="60dp"/>
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

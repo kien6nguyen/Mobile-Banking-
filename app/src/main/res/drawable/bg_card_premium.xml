@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:angle="0"
+                android:startColor="#0F2027"
+                android:centerColor="#203A43"
+                android:endColor="#2C5364"
+                android:type="linear" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <item android:right="-50dp" android:bottom="-50dp" android:top="20dp" android:left="50dp">
+        <shape>
+            <solid android:color="#10FFFFFF"/>
+            <corners android:radius="100dp"/>
+        </shape>
+    </item>
+    <item android:right="150dp" android:bottom="150dp" android:top="-50dp" android:left="-50dp">
+        <shape>
+            <solid android:color="#08FFFFFF"/>
+            <corners android:radius="100dp"/>
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/ic_card_pattern"
+        android:gravity="bottom|right" />
+</layer-list>

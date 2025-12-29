@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Outer stylized diamond -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M24,4 L40,12 L40,24 Q40,36 24,44 Q8,36 8,24 L8,12 Z" />
+    <!-- White V inside -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,18 L24,34 L32,18 L28,18 L24,26 L20,18 Z" />
+</vector>
